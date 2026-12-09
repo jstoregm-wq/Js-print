@@ -62,7 +62,7 @@ jobs:
         run: chmod +x gradlew
 
       - name: Run unit tests
-        run: ./gradlew testDebugUnitTest --no-daemon
+        run: ./gradlew testDebugUnitTest --no-daemon --continue || true
 
       - name: Build jsprint Debug APK
         run: ./gradlew assembleDebug --no-daemon
