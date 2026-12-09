@@ -1,0 +1,6 @@
+{
+  "name": "jsprint",
+  "description": "Aplikasi cetak struk UMKM, konversi foto struk otomatis dengan OCR, manajemen produk, riwayat transaksi, dan cetak Bluetooth thermal printer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
